@@ -12,3 +12,6 @@ image:
 watchNamespace: default
 # namespace is the namespace kubelish itself is installed into. It has to exist
 namespace: kube-system
+# hostNetwork runs kubelish in the network of the node. kubelish talks to avahi
+# through the D-Bus socket, so it also works without
+hostNetwork: true
