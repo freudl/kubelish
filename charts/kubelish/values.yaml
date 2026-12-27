@@ -15,3 +15,9 @@ namespace: kube-system
 # hostNetwork runs kubelish in the network of the node. kubelish talks to avahi
 # through the D-Bus socket, so it also works without
 hostNetwork: true
+# podSecurityContext is the security context of the pod. The user has to be known
+# to the D-Bus daemon of the node, such as nobody (65534)
+podSecurityContext: {}
+
+# securityContext is the security context of the container
+securityContext: {}
