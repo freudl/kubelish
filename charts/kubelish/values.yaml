@@ -6,3 +6,7 @@ image:
 # tag: 5.0.0
   # pullPolicy dictates when an image is pulled when a pod is created, it may be Always, Never, or IfNotPresent
   pullPolicy: IfNotPresent
+
+# watchNamespace is the namespace whose services are announced. An empty string
+# watches all namespaces
+watchNamespace: default
