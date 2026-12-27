@@ -6,3 +6,6 @@ image:
 # tag: 5.0.0
   # pullPolicy dictates when an image is pulled when a pod is created, it may be Always, Never, or IfNotPresent
   pullPolicy: IfNotPresent
+
+# namespace is the namespace kubelish itself is installed into. It has to exist
+namespace: kube-system

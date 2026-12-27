@@ -2,7 +2,7 @@ apiVersion: apps/v1
 kind: DaemonSet
 metadata:
   name: {{ .Release.Name }}
-  namespace: kube-system
+  namespace: {{ .Values.namespace }}
 spec:
   selector:
     matchLabels:
