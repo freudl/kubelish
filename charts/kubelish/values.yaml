@@ -6,3 +6,7 @@ image:
 # tag: 5.0.0
   # pullPolicy dictates when an image is pulled when a pod is created, it may be Always, Never, or IfNotPresent
   pullPolicy: IfNotPresent
+
+# hostNetwork runs kubelish in the network of the node. kubelish talks to avahi
+# through the D-Bus socket, so it also works without
+hostNetwork: true

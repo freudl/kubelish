@@ -20,7 +20,7 @@ spec:
         operator: Exists
         effect: NoSchedule
       terminationGracePeriodSeconds: 30
-      hostNetwork: true
+      hostNetwork: {{ .Values.hostNetwork }}
       serviceAccountName: {{ .Release.Name }}
       containers:
       - image: "{{ .Values.image.repository }}:{{ default .Chart.AppVersion .Values.image.tag }}"
