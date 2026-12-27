@@ -6,3 +6,10 @@ image:
 # tag: 5.0.0
   # pullPolicy dictates when an image is pulled when a pod is created, it may be Always, Never, or IfNotPresent
   pullPolicy: IfNotPresent
+
+# podSecurityContext is the security context of the pod. The user has to be known
+# to the D-Bus daemon of the node, such as nobody (65534)
+podSecurityContext: {}
+
+# securityContext is the security context of the container
+securityContext: {}

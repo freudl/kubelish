@@ -22,12 +22,20 @@ spec:
       terminationGracePeriodSeconds: 30
       hostNetwork: true
       serviceAccountName: {{ .Release.Name }}
+      {{- with .Values.podSecurityContext }}
+      securityContext:
+        {{- toYaml . | nindent 8 }}
+      {{- end }}
       containers:
       - image: "{{ .Values.image.repository }}:{{ default .Chart.AppVersion .Values.image.tag }}"
         command: ["/kubelish"]
         args: ["--namespace", "default", "watch"]
         name: {{ .Release.Name }}
         imagePullPolicy: {{ .Values.image.pullPolicy }}
+        {{- with .Values.securityContext }}
+        securityContext:
+          {{- toYaml . | nindent 10 }}
+        {{- end }}
         resources:
           requests:
             memory: "32Mi"
