@@ -8,5 +8,5 @@ image:
   pullPolicy: IfNotPresent
 
 # watchNamespace is the namespace whose services are announced. An empty string
-# watches all namespaces
+# watches all namespaces. The chart only grants access to the services in here
 watchNamespace: default
