@@ -10,3 +10,5 @@ image:
 # watchNamespace is the namespace whose services are announced. An empty string
 # watches all namespaces. The chart only grants access to the services in here
 watchNamespace: default
+# namespace is the namespace kubelish itself is installed into. It has to exist
+namespace: kube-system
